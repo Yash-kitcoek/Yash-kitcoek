@@ -26,7 +26,7 @@
 ### 🛠 About Me
 
 - 🎓 B.Tech in **Computer Science & Engineering (AI & ML)** at Kolhapur Institute of Technology · CGPA **8.2** · Expected 2028
-- 💼 Former **Full Stack Developer Intern at Ricoz Innovation** (Jul–Dec 2025): built **SolarFlow OS**, a role-based solar installation workflow platform (Next.js · Express · MongoDB)
+- 💼 Former **Full Stack Developer Intern at Ricoz Innovation** (Jul–Dec 2026): built **SolarFlow OS**, a role-based solar installation workflow platform (Next.js · Express · MongoDB)
 - 🚀 I ship end to end: REST APIs, JWT auth, databases, AI features and live deployments on **Netlify, Render and Streamlit Cloud**
 - 🧠 Applied AI: **RAG pipelines, vector search (ChromaDB), LLM integration, YOLO object detection, Whisper speech-to-text**
 - 🧩 **200+ problems solved on [LeetCode](https://leetcode.com/u/Yash__12345/)**, strong in DSA, OOP, DBMS and Operating Systems
@@ -39,7 +39,7 @@
 
 ### 💼 Experience
 
-**Full Stack Developer Intern · Ricoz Innovation** · *Jul 2025 – Dec 2025* · [Code](https://github.com/Yash-kitcoek/Ricoz_inn_solarflow_internship)
+**Full Stack Developer Intern · Ricoz Innovation** · *Jul 2026 – Dec 2026* · [Code](https://github.com/Yash-kitcoek/Ricoz_inn_solarflow_internship)
 
 - Built **SolarFlow OS**, a MERN-style full-stack app: Next.js (App Router) frontend, Express.js REST API, MongoDB
 - Implemented **JWT authentication (httpOnly cookies)** and **role-based access control** for five user roles (admin, project manager, engineer, contractor, finance) with an admin approval workflow
